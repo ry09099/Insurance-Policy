@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pax Assistance – Voucher Validation</title>
+  <style>
+    /* Core layout */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9fb;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #4b0082; /* deep purple */
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8em;
+    }
+    main {
+      max-width: 600px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      margin: 12px 0;
+      font-size: 16px;
+    }
+    .label {
+      font-weight: 600;
+      color: #555;
+    }
+    .value {
+      font-weight: 400;
+      color: #222;
+    }
+    .status {
+      margin-top: 20px;
+      font-size: 1.2em;
+      font-weight: 600;
+    }
+    .valid {
+      color: #28a745; /* green */
+    }
+    .invalid {
+      color: #dc3545; /* red */
+    }
+    footer {
+      text-align: center;
+      color: #777;
+      font-size: 0.9em;
+      margin: 30px 0 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pax Assistance</h1>
+  </header>
+
+  <main>
+    <h2>Voucher Validation</h2>
+    <div class="info-row"><span class="label">Plan Code:</span><span class="value">LGHD35</span></div>
+    <div class="info-row"><span class="label">Voucher Code:</span><span class="value">A003CFJ</span></div>
+    <div class="info-row"><span class="label">Policyholder:</span><span class="value">John Doe</span></div>
+    <div class="info-row"><span class="label">Valid From:</span><span class="value">01 Jan 2025</span></div>
+    <div class="info-row"><span class="label">Valid Until:</span><span class="value">31 Dec 2025</span></div>
+    <div class="info-row status"><span class="label">Status:</span>
+      <span class="value valid">VALID</span>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Pax Assistance. All rights reserved.
+  </footer>
+</body>
+</html>
